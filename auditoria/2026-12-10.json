@@ -1,0 +1,115 @@
+{
+ "fecha": "2026-12-10",
+ "generado": "2026-12-10T05:00:00-03:00",
+ "duracion_segundos": 738,
+ "fuentes": {
+  "sepa": {
+   "resultado": "viejo",
+   "codigo_salida": 0,
+   "segundos": 41,
+   "fecha_datos": "2026-12-09"
+  },
+  "modo": {
+   "resultado": "ok",
+   "codigo_salida": 0,
+   "segundos": 673
+  },
+  "galicia": {
+   "resultado": "ok",
+   "codigo_salida": 0,
+   "segundos": 19
+  },
+  "carrefour_promos": {
+   "resultado": "ok",
+   "codigo_salida": 0,
+   "segundos": 1
+  },
+  "anonima_promos": {
+   "resultado": "ok_desde_pc",
+   "fecha_pc": "2026-12-09",
+   "dias": 1,
+   "segundos": 0
+  },
+  "brubank": {
+   "resultado": "ok",
+   "codigo_salida": 0,
+   "segundos": 0
+  }
+ },
+ "conteos": {
+  "sepa": {
+   "productos_2-1-379": 7376,
+   "productos_9-1-32": 3729,
+   "productos_9-1-473": 2313,
+   "productos_10-1-9": 20944,
+   "productos_10-3-767": 2280,
+   "productos_10-3-786": 2612,
+   "productos_10-3-644": 2701,
+   "con_oferta_2-1-379": 2502,
+   "con_oferta_9-1-32": 0,
+   "con_oferta_9-1-473": 0,
+   "con_oferta_10-1-9": 1626,
+   "con_oferta_10-3-767": 77,
+   "con_oferta_10-3-786": 83,
+   "con_oferta_10-3-644": 85
+  },
+  "modo": {
+   "promos_que_aplican": 2,
+   "auditoria_candidatas": 1587,
+   "auditoria_vigentes_o_proximas": 1456,
+   "auditoria_aplican": 2,
+   "auditoria_descartadas": 1454
+  },
+  "galicia": {
+   "promos_que_aplican": 2,
+   "auditoria_catalogo_total": 2906,
+   "auditoria_supermercados": 43,
+   "auditoria_de_nuestras_cadenas": 5,
+   "auditoria_aplican": 2
+  },
+  "carrefour_promos": {
+   "filas": 178,
+   "vigentes": 26,
+   "vigentes_express": 14,
+   "aplican_a_facundo": 1
+  },
+  "anonima_promos": {
+   "tarjetas_en_pagina": 127,
+   "promos_distintas": 75,
+   "aplican_o_dudosas": 2
+  },
+  "brubank": {
+   "beneficios": 85,
+   "de_supermercados": 1,
+   "de_nuestras_cadenas": 0
+  }
+ },
+ "archivo": {
+  "origen_sepa": "sepa_2026-12-09.json",
+  "fecha_sepa": "2026-12-09",
+  "fechas_promos": {
+   "modo": "2026-12-10",
+   "galicia": "2026-12-10",
+   "carrefour_promos": "2026-12-10",
+   "anonima_promos": "2026-12-09"
+  },
+  "lineas_por_tipo": {
+   "M": 14,
+   "S": 7,
+   "P": 9932,
+   "$": 26191,
+   "A": 74,
+   "R": 452,
+   "B": 3753,
+   "Q": 6
+  },
+  "bytes_gzip": 474121,
+  "sha256": "9b3baeaa67e008aba6bdd29e5950367043b84715e87565128944b8a3afb6b66c"
+ },
+ "alertas": [
+  "SEPA: el ZIP más nuevo es del 2026-12-09, no de hoy (2026-12-10)",
+  "modo.auditoria_candidatas: 1144 -> 1587 (+39%)",
+  "modo.auditoria_vigentes_o_proximas: 1012 -> 1456 (+44%)",
+  "modo.auditoria_descartadas: 1010 -> 1454 (+44%)"
+ ]
+}
