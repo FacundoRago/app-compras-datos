@@ -1,0 +1,17 @@
+{
+ "fecha": "2026-12-23",
+ "generado": "2026-12-23T20:36:47-03:00",
+ "etiqueta": "d2026-12-23",
+ "archivo": "diario.tsv.gz",
+ "firma": "diario.sig",
+ "sha256": "276afbfbe7d190bdb5b315adf9926b4fb7b7f55409953a342b7e680b603aec88",
+ "bytes": 476912,
+ "fecha_sepa": "2026-12-23",
+ "fechas_promos": {
+  "modo": "2026-12-23",
+  "galicia": "2026-12-23",
+  "carrefour_promos": "2026-12-14",
+  "anonima_promos": "2026-12-09"
+ },
+ "alertas": 2
+}
