@@ -1,0 +1,97 @@
+{
+ "fecha": "2026-12-26",
+ "generado": "2026-12-26T19:30:22-03:00",
+ "duracion_segundos": 1004,
+ "fuentes": {
+  "sepa": {
+   "resultado": "falla",
+   "codigo_salida": 1,
+   "segundos": 193,
+   "detalle": "-compras/app-compras/fuentes/sepa.py\", line 364, in main\n    rec = elegir_recurso(a.dia)\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/app-compras/app-compras/fuentes/sepa.py\", line 46, in elegir_recurso\n    pkg = comun.get_json(CKAN)[\"result\"]\n          ^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/app-compras/app-compras/fuentes/comun.py\", line 64, in get_json\n    status, hdr, cuerpo = get(url, headers=headers, **kw)\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/app-compras/app-compras/fuentes/comun.py\", line 60, in get\n    raise RuntimeError(f\"GET falló tras {intentos} intentos: {url}: {ultimo}\")\nRuntimeError: GET falló tras 3 intentos: https://datos.produccion.gob.ar/api/3/action/package_show?id=sepa-precios: <urlopen error timed out>\n",
+   "usa_resultado_anterior": true
+  },
+  "modo": {
+   "resultado": "ok",
+   "codigo_salida": 0,
+   "segundos": 789
+  },
+  "galicia": {
+   "resultado": "ok",
+   "codigo_salida": 0,
+   "segundos": 21
+  },
+  "carrefour_promos": {
+   "resultado": "falla",
+   "codigo_salida": 1,
+   "segundos": 0,
+   "detalle": "mpras/app-compras/fuentes/carrefour_promos.py\", line 45, in md\n    return comun.get_json(f\"{BASE}/{entidad}/search?_fields={','.join(campos)}\", headers=hdr)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/app-compras/app-compras/fuentes/comun.py\", line 66, in get_json\n    raise RuntimeError(f\"HTTP {status} en {url}: {cuerpo[:300]}\")\nRuntimeError: HTTP 403 en https://www.carrefour.com.ar/api/dataentities/BP/search?_fields=id,title,sub_title,discount_percentage,discounts_amount_installments,discount_text_info,order,active_from,active_to,active,validText,valid,hyper,market,ecommerce,express,maxi,legal,monday,tuesday,wednesday,thursday,friday,saturday,sunday,idBank,idCard: \u001f�\b\u0000\u0000\u0000\u0000\u0000\u0004\u0003�V�M-.NLOU�Rr�/J�LII�S�\u0005\u0000\u0000\u0000��\u0003\u0000��\u0006�\u0017\u0000\u0000\u0000\n",
+   "usa_resultado_anterior": true
+  },
+  "anonima_promos": {
+   "resultado": "ok_desde_pc",
+   "fecha_pc": "2026-12-09",
+   "dias": 17,
+   "segundos": 0
+  },
+  "brubank": {
+   "resultado": "ok",
+   "codigo_salida": 0,
+   "segundos": 0
+  }
+ },
+ "conteos": {
+  "sepa": {},
+  "modo": {
+   "promos_que_aplican": 2,
+   "auditoria_candidatas": 1769,
+   "auditoria_vigentes_o_proximas": 1639,
+   "auditoria_aplican": 2,
+   "auditoria_descartadas": 1637
+  },
+  "galicia": {
+   "promos_que_aplican": 3,
+   "auditoria_catalogo_total": 2009,
+   "auditoria_supermercados": 47,
+   "auditoria_de_nuestras_cadenas": 6,
+   "auditoria_aplican": 3
+  },
+  "carrefour_promos": {},
+  "anonima_promos": {
+   "tarjetas_en_pagina": 127,
+   "promos_distintas": 75,
+   "aplican_o_dudosas": 2
+  },
+  "brubank": {
+   "beneficios": 85,
+   "de_supermercados": 1,
+   "de_nuestras_cadenas": 0
+  }
+ },
+ "archivo": {
+  "origen_sepa": "previo",
+  "fecha_sepa": "2026-12-23",
+  "fechas_promos": {
+   "modo": "2026-12-26",
+   "galicia": "2026-12-26",
+   "carrefour_promos": "2026-12-14",
+   "anonima_promos": "2026-12-09"
+  },
+  "lineas_por_tipo": {
+   "M": 7,
+   "S": 7,
+   "P": 10055,
+   "$": 26176,
+   "A": 84,
+   "R": 455,
+   "B": 3737,
+   "Q": 6
+  },
+  "bytes_gzip": 476875,
+  "sha256": "67e3f136376d57569ad754090d92dba5482574e3a73c2e6ec136c3e7d5a88b2c"
+ },
+ "alertas": [
+  "sepa: FALLÓ (código 1); se usa el último resultado bueno",
+  "carrefour_promos: FALLÓ (código 1); se usa el último resultado bueno",
+  "anonima_promos: el dato que dejó la PC tiene 17 días (del 2026-12-09); ¿está andando la tarea programada?"
+ ]
+}
