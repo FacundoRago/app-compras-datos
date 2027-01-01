@@ -1,0 +1,110 @@
+{
+ "fecha": "2026-12-06",
+ "generado": "2026-12-06T21:39:00-03:00",
+ "duracion_segundos": 609,
+ "fuentes": {
+  "sepa": {
+   "resultado": "ok",
+   "codigo_salida": 0,
+   "segundos": 49,
+   "fecha_datos": "2026-12-06"
+  },
+  "modo": {
+   "resultado": "ok",
+   "codigo_salida": 0,
+   "segundos": 535
+  },
+  "galicia": {
+   "resultado": "ok",
+   "codigo_salida": 0,
+   "segundos": 21
+  },
+  "carrefour_promos": {
+   "resultado": "ok",
+   "codigo_salida": 0,
+   "segundos": 1
+  },
+  "anonima_promos": {
+   "resultado": "ok_desde_pc",
+   "fecha_pc": "2026-12-01",
+   "dias": 5,
+   "segundos": 0
+  },
+  "brubank": {
+   "resultado": "ok",
+   "codigo_salida": 0,
+   "segundos": 0
+  }
+ },
+ "conteos": {
+  "sepa": {
+   "productos_10-1-9": 21322,
+   "productos_10-3-767": 2327,
+   "productos_10-3-786": 2644,
+   "productos_10-3-644": 2743,
+   "productos_2-1-379": 7518,
+   "productos_9-1-473": 2353,
+   "productos_9-1-32": 3767,
+   "con_oferta_10-1-9": 1669,
+   "con_oferta_10-3-767": 82,
+   "con_oferta_10-3-786": 92,
+   "con_oferta_10-3-644": 86,
+   "con_oferta_2-1-379": 2457,
+   "con_oferta_9-1-473": 0,
+   "con_oferta_9-1-32": 0
+  },
+  "modo": {
+   "promos_que_aplican": 2,
+   "auditoria_candidatas": 1155,
+   "auditoria_vigentes_o_proximas": 1023,
+   "auditoria_aplican": 2,
+   "auditoria_descartadas": 1021
+  },
+  "galicia": {
+   "promos_que_aplican": 2,
+   "auditoria_catalogo_total": 2987,
+   "auditoria_supermercados": 49,
+   "auditoria_de_nuestras_cadenas": 5,
+   "auditoria_aplican": 2
+  },
+  "carrefour_promos": {
+   "filas": 178,
+   "vigentes": 27,
+   "vigentes_express": 14,
+   "aplican_a_facundo": 1
+  },
+  "anonima_promos": {
+   "tarjetas_en_pagina": 133,
+   "promos_distintas": 77,
+   "aplican_o_dudosas": 2
+  },
+  "brubank": {
+   "beneficios": 85,
+   "de_supermercados": 1,
+   "de_nuestras_cadenas": 0
+  }
+ },
+ "archivo": {
+  "origen_sepa": "sepa_2026-12-06.json",
+  "fecha_sepa": "2026-12-06",
+  "fechas_promos": {
+   "modo": "2026-12-06",
+   "galicia": "2026-12-06",
+   "carrefour_promos": "2026-12-06",
+   "anonima_promos": "2026-12-01"
+  },
+  "lineas_por_tipo": {
+   "M": 14,
+   "S": 7,
+   "P": 10036,
+   "$": 26692,
+   "A": 88,
+   "R": 454,
+   "B": 3797,
+   "Q": 6
+  },
+  "bytes_gzip": 476769,
+  "sha256": "41af88baac65eec9259e5c759afe1fb4019ae0c137802b6620e073752f1483b7"
+ },
+ "alertas": []
+}
