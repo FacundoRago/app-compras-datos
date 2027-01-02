@@ -1,0 +1,109 @@
+{
+ "fecha": "2026-12-21",
+ "generado": "2026-12-21T22:13:41-03:00",
+ "duracion_segundos": 1093,
+ "fuentes": {
+  "sepa": {
+   "resultado": "ok",
+   "codigo_salida": 0,
+   "segundos": 46,
+   "fecha_datos": "2026-12-21"
+  },
+  "modo": {
+   "resultado": "ok",
+   "codigo_salida": 0,
+   "segundos": 1020
+  },
+  "galicia": {
+   "resultado": "ok",
+   "codigo_salida": 0,
+   "segundos": 24
+  },
+  "carrefour_promos": {
+   "resultado": "falla",
+   "codigo_salida": 1,
+   "segundos": 0,
+   "detalle": "mpras/app-compras/fuentes/carrefour_promos.py\", line 45, in md\n    return comun.get_json(f\"{BASE}/{entidad}/search?_fields={','.join(campos)}\", headers=hdr)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/app-compras/app-compras/fuentes/comun.py\", line 66, in get_json\n    raise RuntimeError(f\"HTTP {status} en {url}: {cuerpo[:300]}\")\nRuntimeError: HTTP 403 en https://www.carrefour.com.ar/api/dataentities/BP/search?_fields=id,title,sub_title,discount_percentage,discounts_amount_installments,discount_text_info,order,active_from,active_to,active,validText,valid,hyper,market,ecommerce,express,maxi,legal,monday,tuesday,wednesday,thursday,friday,saturday,sunday,idBank,idCard: \u001f�\b\u0000\u0000\u0000\u0000\u0000\u0004\u0003�V�M-.NLOU�Rr�/J�LII�S�\u0005\u0000\u0000\u0000��\u0003\u0000��\u0006�\u0017\u0000\u0000\u0000\n",
+   "usa_resultado_anterior": true
+  },
+  "anonima_promos": {
+   "resultado": "ok",
+   "codigo_salida": 0,
+   "segundos": 1
+  },
+  "brubank": {
+   "resultado": "ok",
+   "codigo_salida": 0,
+   "segundos": 0
+  }
+ },
+ "conteos": {
+  "sepa": {
+   "productos_10-1-9": 20500,
+   "productos_10-3-767": 2106,
+   "productos_10-3-786": 2590,
+   "productos_10-3-644": 2718,
+   "productos_9-1-32": 3700,
+   "productos_9-1-473": 2345,
+   "productos_2-1-379": 7507,
+   "con_oferta_10-1-9": 1710,
+   "con_oferta_10-3-767": 71,
+   "con_oferta_10-3-786": 68,
+   "con_oferta_10-3-644": 74,
+   "con_oferta_9-1-32": 0,
+   "con_oferta_9-1-473": 0,
+   "con_oferta_2-1-379": 2386
+  },
+  "modo": {
+   "promos_que_aplican": 2,
+   "auditoria_candidatas": 1793,
+   "auditoria_vigentes_o_proximas": 1668,
+   "auditoria_aplican": 2,
+   "auditoria_descartadas": 1666
+  },
+  "galicia": {
+   "promos_que_aplican": 2,
+   "auditoria_catalogo_total": 3000,
+   "auditoria_supermercados": 56,
+   "auditoria_de_nuestras_cadenas": 5,
+   "auditoria_aplican": 2
+  },
+  "carrefour_promos": {},
+  "anonima_promos": {
+   "tarjetas_en_pagina": 136,
+   "promos_distintas": 80,
+   "aplican_o_dudosas": 3
+  },
+  "brubank": {
+   "beneficios": 85,
+   "de_supermercados": 1,
+   "de_nuestras_cadenas": 0
+  }
+ },
+ "archivo": {
+  "origen_sepa": "sepa_2026-12-21.json",
+  "fecha_sepa": "2026-12-21",
+  "fechas_promos": {
+   "modo": "2026-12-21",
+   "galicia": "2026-12-21",
+   "carrefour_promos": "2026-12-14",
+   "anonima_promos": "2026-12-21"
+  },
+  "lineas_por_tipo": {
+   "M": 14,
+   "S": 7,
+   "P": 10037,
+   "$": 26235,
+   "A": 88,
+   "R": 451,
+   "B": 3746,
+   "Q": 6
+  },
+  "bytes_gzip": 476218,
+  "sha256": "b6ba3f9ba06885f2adcbd0c1658b4fd979e49e9d226aeac89b8f86ae8ea468ea"
+ },
+ "alertas": [
+  "carrefour_promos: FALLÓ (código 1); se usa el último resultado bueno",
+  "anonima_promos.aplican_o_dudosas: 2 -> 3 (+50%)"
+ ]
+}

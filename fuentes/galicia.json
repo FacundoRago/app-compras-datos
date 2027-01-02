@@ -1,0 +1,329 @@
+{
+ "fuente": "Galicia",
+ "auditoria": {
+  "consultado": "2027-01-01T21:05:40-03:00",
+  "catalogo_total": 1561,
+  "supermercados": 23,
+  "de_nuestras_cadenas": 2,
+  "por_tipo": {
+   "cuotas": 1,
+   "ahorro": 1
+  },
+  "aplican": 1
+ },
+ "promos": [
+  {
+   "id": 198813,
+   "comercio": "Vea",
+   "porcentaje": null,
+   "dias": [],
+   "desde": null,
+   "hasta": null,
+   "minimo": null,
+   "tope": null,
+   "tope_periodo": null,
+   "tope_agrupa_por": null,
+   "segmento": "Cross",
+   "solo_qr": false,
+   "tienda_fisica": null,
+   "via_modo": false,
+   "como_pagar": "",
+   "acumulable": true,
+   "medios_facundo": {
+    "galicia_visa_debito": false,
+    "galicia_master_credito": false
+   },
+   "locales_total": 200,
+   "legales": "",
+   "aplica_segmento": true,
+   "sucursales": {
+    "carrefour_24sep": "no",
+    "carrefour_25mayo": "no",
+    "carrefour_lima": "no",
+    "vea_24sep": "si",
+    "anonima_libertad": "no"
+   }
+  }
+ ],
+ "descartes": {
+  "192524": "Supermercados La Anonima: Hasta 3 cuotas sin interés (cuotas, no descuento)"
+ },
+ "supermercados_todas": [
+  {
+   "id": 192524,
+   "titulo": "Supermercados La Anonima",
+   "promocion": "Hasta 3 cuotas sin interés",
+   "leyendaDiasAplicacion": "Jueves a Domingo",
+   "modeloAtencion": {
+    "nombre": "Cross",
+    "exclusivo": false
+   },
+   "pagoQR": false,
+   "fechaHasta": "2027-03-31T00:00:00"
+  },
+  {
+   "id": 193176,
+   "titulo": "Tiendas Elten",
+   "promocion": "20% de ahorro",
+   "leyendaDiasAplicacion": "Todos los días",
+   "modeloAtencion": {
+    "nombre": "Masivo",
+    "exclusivo": false
+   },
+   "pagoQR": false,
+   "fechaHasta": "2027-03-31T00:00:00"
+  },
+  {
+   "id": 193177,
+   "titulo": "Tiendas Elten",
+   "promocion": "25% de ahorro",
+   "leyendaDiasAplicacion": "Todos los días",
+   "modeloAtencion": {
+    "nombre": "Eminent",
+    "exclusivo": true
+   },
+   "pagoQR": false,
+   "fechaHasta": "2027-03-31T00:00:00"
+  },
+  {
+   "id": 193251,
+   "titulo": "Coto",
+   "promocion": "25% de ahorro",
+   "leyendaDiasAplicacion": "Martes",
+   "modeloAtencion": {
+    "nombre": "Cross",
+    "exclusivo": false
+   },
+   "pagoQR": true,
+   "fechaHasta": "2027-02-28T00:00:00"
+  },
+  {
+   "id": 196407,
+   "titulo": "Supermercados El Nene",
+   "promocion": "Hasta 3 cuotas sin interés",
+   "leyendaDiasAplicacion": "Jueves a Domingo",
+   "modeloAtencion": {
+    "nombre": "Cross",
+    "exclusivo": false
+   },
+   "pagoQR": false,
+   "fechaHasta": "2027-03-31T00:00:00"
+  },
+  {
+   "id": 196408,
+   "titulo": "Almacenes Pampas",
+   "promocion": "Hasta 3 cuotas sin interés",
+   "leyendaDiasAplicacion": "Jueves a Domingo",
+   "modeloAtencion": {
+    "nombre": "Cross",
+    "exclusivo": false
+   },
+   "pagoQR": false,
+   "fechaHasta": "2027-03-31T00:00:00"
+  },
+  {
+   "id": 196409,
+   "titulo": "Almacenes de Marca",
+   "promocion": "Hasta 3 cuotas sin interés",
+   "leyendaDiasAplicacion": "Jueves a Domingo",
+   "modeloAtencion": {
+    "nombre": "Cross",
+    "exclusivo": false
+   },
+   "pagoQR": false,
+   "fechaHasta": "2027-03-31T00:00:00"
+  },
+  {
+   "id": 197350,
+   "titulo": "HiperChangomas",
+   "promocion": "Hasta 3 cuotas sin interés",
+   "leyendaDiasAplicacion": "Jueves a Domingo",
+   "modeloAtencion": {
+    "nombre": "Cross",
+    "exclusivo": false
+   },
+   "pagoQR": false,
+   "fechaHasta": "2027-03-31T00:00:00"
+  },
+  {
+   "id": 197351,
+   "titulo": "SuperChangomas",
+   "promocion": "Hasta 3 cuotas sin interés",
+   "leyendaDiasAplicacion": "Jueves a Domingo",
+   "modeloAtencion": {
+    "nombre": "Cross",
+    "exclusivo": false
+   },
+   "pagoQR": false,
+   "fechaHasta": "2027-03-31T00:00:00"
+  },
+  {
+   "id": 197352,
+   "titulo": "Changomas",
+   "promocion": "Hasta 3 cuotas sin interés",
+   "leyendaDiasAplicacion": "Jueves a Domingo",
+   "modeloAtencion": {
+    "nombre": "Cross",
+    "exclusivo": false
+   },
+   "pagoQR": false,
+   "fechaHasta": "2027-03-31T00:00:00"
+  },
+  {
+   "id": 197353,
+   "titulo": "Mas Go",
+   "promocion": "Hasta 3 cuotas sin interés",
+   "leyendaDiasAplicacion": "Jueves a Domingo",
+   "modeloAtencion": {
+    "nombre": "Cross",
+    "exclusivo": false
+   },
+   "pagoQR": false,
+   "fechaHasta": "2027-03-31T00:00:00"
+  },
+  {
+   "id": 197401,
+   "titulo": "Mas Go",
+   "promocion": "Hasta 12 cuotas sin interés",
+   "leyendaDiasAplicacion": "Todos los días",
+   "modeloAtencion": {
+    "nombre": "Cross",
+    "exclusivo": false
+   },
+   "pagoQR": false,
+   "fechaHasta": "2027-04-30T00:00:00"
+  },
+  {
+   "id": 197402,
+   "titulo": "HiperChangomas",
+   "promocion": "Hasta 12 cuotas sin interés",
+   "leyendaDiasAplicacion": "Todos los días",
+   "modeloAtencion": {
+    "nombre": "Cross",
+    "exclusivo": false
+   },
+   "pagoQR": false,
+   "fechaHasta": "2027-04-30T00:00:00"
+  },
+  {
+   "id": 197403,
+   "titulo": "SuperChangomas",
+   "promocion": "Hasta 12 cuotas sin interés",
+   "leyendaDiasAplicacion": "Todos los días",
+   "modeloAtencion": {
+    "nombre": "Cross",
+    "exclusivo": false
+   },
+   "pagoQR": false,
+   "fechaHasta": "2027-04-30T00:00:00"
+  },
+  {
+   "id": 197404,
+   "titulo": "Changomas",
+   "promocion": "Hasta 12 cuotas sin interés",
+   "leyendaDiasAplicacion": "Todos los días",
+   "modeloAtencion": {
+    "nombre": "Cross",
+    "exclusivo": false
+   },
+   "pagoQR": false,
+   "fechaHasta": "2027-04-30T00:00:00"
+  },
+  {
+   "id": 197405,
+   "titulo": "MasOnline",
+   "promocion": "Hasta 12 cuotas sin interés",
+   "leyendaDiasAplicacion": "Todos los días",
+   "modeloAtencion": {
+    "nombre": "Cross",
+    "exclusivo": false
+   },
+   "pagoQR": false,
+   "fechaHasta": "2027-04-30T00:00:00"
+  },
+  {
+   "id": 198010,
+   "titulo": "www.thefoodmarket.com.ar",
+   "promocion": "25% de ahorro",
+   "leyendaDiasAplicacion": "Jueves",
+   "modeloAtencion": {
+    "nombre": "Cross",
+    "exclusivo": false
+   },
+   "pagoQR": true,
+   "fechaHasta": "2027-03-31T00:00:00"
+  },
+  {
+   "id": 198014,
+   "titulo": "The Food Market",
+   "promocion": "25% de ahorro",
+   "leyendaDiasAplicacion": "Jueves",
+   "modeloAtencion": {
+    "nombre": "Cross",
+    "exclusivo": false
+   },
+   "pagoQR": true,
+   "fechaHasta": "2027-03-31T00:00:00"
+  },
+  {
+   "id": 198046,
+   "titulo": "Coto",
+   "promocion": "Hasta 12 cuotas sin interés",
+   "leyendaDiasAplicacion": "Todos los días",
+   "modeloAtencion": {
+    "nombre": "Cross",
+    "exclusivo": false
+   },
+   "pagoQR": false,
+   "fechaHasta": "2027-04-30T00:00:00"
+  },
+  {
+   "id": 198811,
+   "titulo": "Disco",
+   "promocion": "20% de ahorro",
+   "leyendaDiasAplicacion": "Viernes y Sábado ",
+   "modeloAtencion": {
+    "nombre": "Cross",
+    "exclusivo": false
+   },
+   "pagoQR": true,
+   "fechaHasta": "2027-01-31T00:00:00"
+  },
+  {
+   "id": 198813,
+   "titulo": "Vea",
+   "promocion": "20% de ahorro",
+   "leyendaDiasAplicacion": "Viernes",
+   "modeloAtencion": {
+    "nombre": "Cross",
+    "exclusivo": false
+   },
+   "pagoQR": true,
+   "fechaHasta": "2027-01-31T00:00:00"
+  },
+  {
+   "id": 198815,
+   "titulo": "Jumbo",
+   "promocion": "20% de ahorro",
+   "leyendaDiasAplicacion": "Martes y Jueves ",
+   "modeloAtencion": {
+    "nombre": "Cross",
+    "exclusivo": false
+   },
+   "pagoQR": true,
+   "fechaHasta": "2027-01-31T00:00:00"
+  },
+  {
+   "id": 198816,
+   "titulo": "MAKRO",
+   "promocion": "20% de ahorro",
+   "leyendaDiasAplicacion": "Jueves",
+   "modeloAtencion": {
+    "nombre": "Cross",
+    "exclusivo": false
+   },
+   "pagoQR": true,
+   "fechaHasta": "2027-01-31T00:00:00"
+  }
+ ]
+}
